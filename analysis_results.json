@@ -1,0 +1,82 @@
+{
+  "globalReadinessScore": 59,
+  "executiveVerdict": "significant work needed",
+  "standards": {
+    "ISO 9001": {
+      "score": 75,
+      "satisfiedRequirements": [
+        "Standardized testing implemented",
+        "High student satisfaction (4.2/5)",
+        "Document control system exists"
+      ],
+      "missingGaps": [
+        "Document control system is occasionally outdated"
+      ],
+      "recommendations": [
+        "Implement a strict review schedule for document control to ensure all materials are up-to-date."
+      ]
+    },
+    "ISO 14001": {
+      "score": 60,
+      "satisfiedRequirements": [
+        "Energy consumption reduced by 5%",
+        "Solar panels installed"
+      ],
+      "missingGaps": [
+        "No formal campus-wide recycling program",
+        "High paper usage"
+      ],
+      "recommendations": [
+        "Establish a formal recycling policy.",
+        "Digitize administrative processes to reduce paper waste."
+      ]
+    },
+    "ISO 27001": {
+      "score": 35,
+      "satisfiedRequirements": [
+        "Basic firewalls installed",
+        "Password rotation policy in place"
+      ],
+      "missingGaps": [
+        "Student data stored on unencrypted local drives",
+        "No security awareness training",
+        "Incident response plan untested"
+      ],
+      "recommendations": [
+        "URGENT: Encrypt all local drives storing student data.",
+        "Mandate annual security training.",
+        "Conduct a simulated incident response test."
+      ]
+    },
+    "ISO 21001": {
+      "score": 72,
+      "satisfiedRequirements": [
+        "Curriculum reviewed annually",
+        "100% accessibility accommodations",
+        "Consistent teacher training"
+      ],
+      "missingGaps": [
+        "Alumni feedback loop response rate is extremely low (<10%)"
+      ],
+      "recommendations": [
+        "Incentivize alumni feedback to increase response rate to at least 30% for meaningful data."
+      ]
+    },
+    "ISO 45001": {
+      "score": 55,
+      "satisfiedRequirements": [
+        "Fire extinguishers present",
+        "Evacuation maps posted",
+        "Lab safety protocols documented"
+      ],
+      "missingGaps": [
+        "No regular fire drills",
+        "No dedicated health and safety officer"
+      ],
+      "recommendations": [
+        "Appoint a dedicated Health and Safety Officer.",
+        "Schedule and conduct mandatory fire drills every 6 months."
+      ]
+    }
+  }
+}

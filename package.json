@@ -1,0 +1,14 @@
+{
+  "name": "iso-ai-agent",
+  "version": "1.0.0",
+  "description": "ISO Readiness AI Agent",
+  "main": "ai_agent.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ai_agent.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}

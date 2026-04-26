@@ -1,0 +1,10 @@
+{
+    "institutionName": "University of Central Academic Research (UCAR)",
+    "kpi_data": {
+        "Quality Management (9001)": "85% student pass rate. Standardized testing implemented across all departments. Student satisfaction survey scores average 4.2/5. Document control system is in place but occasionally outdated.",
+        "Environmental Management (14001)": "Energy consumption reduced by 5% this year. No formal campus-wide recycling program documented. High paper usage in administration. Solar panels installed on 2 out of 15 buildings.",
+        "Information Security (27001)": "Basic firewalls installed. Mandatory password rotation every 90 days. No formal employee security awareness training conducted this year. Incident response plan exists but hasn't been tested. Some student data stored on unencrypted local drives.",
+        "Educational Organizations (21001)": "Curriculum reviewed and updated annually. Alumni feedback loop established but response rate is <10%. Accessibility accommodations provided to 100% of requesting students. Teacher training hours average 15 hours/year/staff.",
+        "Occupational Health and Safety (45001)": "Fire extinguishers present in all buildings. Evacuation maps posted. No regular fire drills conducted in the last 18 months. No dedicated health and safety officer appointed. Laboratory safety protocols are well-documented."
+    }
+}
